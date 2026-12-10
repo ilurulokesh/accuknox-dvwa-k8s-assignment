@@ -1,0 +1,13 @@
+apiVersion: security.kubearmor.com/v1
+kind: KubeArmorPolicy
+metadata:
+  name: block-dvwa-shadow
+  namespace: dvwa
+spec:
+  selector:
+    matchLabels:
+      app: dvwa
+  file:
+    matchPaths:
+    - path: /etc/shadow
+  action: Block

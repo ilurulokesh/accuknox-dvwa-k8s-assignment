@@ -1,0 +1,20 @@
+Thu Dec 10 17:53:05 2026: [libs]: container: * enabled container runtime socket at '/host/run/k3s/containerd/containerd.sock'
+Thu Dec 10 17:53:05 2026: [libs]: container: * enabled container runtime socket at '/host/run/host-containerd/containerd.sock'
+Thu Dec 10 17:53:05 2026: [libs]: container: Enabled 'containerd' container engine.
+Thu Dec 10 17:53:05 2026: [libs]: container: * enabled container runtime socket at '/host/run/host-containerd/containerd.sock'
+Thu Dec 10 17:53:05 2026: [libs]: container: Enabled 'lxc' container engine.
+Thu Dec 10 17:53:05 2026: [libs]: container: Enabled 'libvirt_lxc' container engine.
+Thu Dec 10 17:53:05 2026: [libs]: container: Enabled 'bpm' container engine.
+Thu Dec 10 17:53:05 2026: Loading rules from:
+Thu Dec 10 17:53:06 2026:    /etc/falco/falco_rules.yaml | schema validation: ok
+Thu Dec 10 17:53:06 2026: Hostname value has been overridden via environment variable to: minikube
+Thu Dec 10 17:53:06 2026: The chosen syscall buffer dimension is: 8388608 bytes (8 MBs)
+Thu Dec 10 17:53:06 2026: Starting health webserver with threadiness 8, listening on 0.0.0.0:8765
+Thu Dec 10 17:53:06 2026: Loaded event sources: syscall
+Thu Dec 10 17:53:06 2026: Enabled event sources: syscall
+Thu Dec 10 17:53:06 2026: Opening 'syscall' source with modern BPF probe.
+Thu Dec 10 17:53:06 2026: One ring buffer every '2' CPUs.
+Thu Dec 10 17:53:06 2026: [libs]: Trying to open the right engine!
+Thu Dec 10 17:53:06 2026: [libs]: libpman: disabled BPF iterators (not running in the root PID namespace, or failed to determine it)
+18:17:21.137995046: Notice A shell was spawned in a container with an attached terminal | evt_type=execve user=root user_uid=0 user_loginuid=-1 process=sh proc_exepath=/bin/dash parent=<NA> command=sh -c cat /etc/shadow; exit terminal=34816 exe_flags=EXE_WRITABLE|EXE_LOWER_LAYER container_id=e6c0da799d23 container_name=dvwa container_image_repository=docker.io/vulnerables/web-dvwa container_image_tag=latest k8s_pod_name=dvwa-f78ffbfbc-8mzpr k8s_ns_name=dvwa
+18:17:21.146624737: Warning Sensitive file opened for reading by non-trusted program | file=/etc/shadow gparent=<NA> ggparent=<NA> gggparent=<NA> evt_type=open user=root user_uid=0 user_loginuid=-1 process=cat proc_exepath=/bin/cat parent=sh command=cat /etc/shadow terminal=34816 container_id=e6c0da799d23 container_name=dvwa container_image_repository=docker.io/vulnerables/web-dvwa container_image_tag=latest k8s_pod_name=dvwa-f78ffbfbc-8mzpr k8s_ns_name=dvwa

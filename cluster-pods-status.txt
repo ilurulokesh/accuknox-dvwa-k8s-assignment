@@ -1,0 +1,15 @@
+NAMESPACE     NAME                                    READY   STATUS             RESTARTS      AGE
+dvwa          dvwa-547d785976-vrxm9                   1/1     Running            0             7m13s
+falco         falco-svcpv                             2/2     Running            2 (15m ago)   117m
+kube-system   coredns-559f6c778d-ldvtx                1/1     Running            2 (15m ago)   6h3m
+kube-system   etcd-minikube                           1/1     Running            2 (15m ago)   6h3m
+kube-system   kindnet-x4bjh                           1/1     Running            2 (15m ago)   6h3m
+kube-system   kube-apiserver-minikube                 1/1     Running            2 (15m ago)   6h3m
+kube-system   kube-controller-manager-minikube        1/1     Running            4 (14m ago)   6h3m
+kube-system   kube-proxy-xlhp6                        1/1     Running            2 (15m ago)   6h3m
+kube-system   kube-scheduler-minikube                 1/1     Running            2 (15m ago)   6h3m
+kube-system   storage-provisioner                     1/1     Running            5 (11m ago)   6h3m
+kubearmor     kubearmor-bpf-containerd-98c2c-vdnwv    0/1     CrashLoopBackOff   7 (43s ago)   86m
+kubearmor     kubearmor-controller-6788676bdb-9n52c   1/1     Running            0             11m
+kubearmor     kubearmor-operator-76f698d6d4-p6p2t     1/1     Running            1 (15m ago)   87m
+kubearmor     kubearmor-relay-6f7bbcdc5c-62krl        1/1     Running            1 (15m ago)   86m
